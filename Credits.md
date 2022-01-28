@@ -1,3 +1,3 @@
-Thanks to everyone involved in the modding wiki: https://github.com/mhvuze/MonsterHunterRiseModding/wiki/
-Thanks to FluffyQuack, Ekey and anyone else involved in RETool: https://residentevilmodding.boards.net/thread/10567/pak-tex-editing-tool
+Thanks to everyone involved in the modding wiki: https://github.com/mhvuze/MonsterHunterRiseModding/wiki/<br>
+Thanks to FluffyQuack, Ekey and anyone else involved in RETool: https://residentevilmodding.boards.net/thread/10567/pak-tex-editing-tool<br>
 Thanks to alphaZomega, Darkness, praydog, and everyone involved in the RE_RSZ template without which this tool wouldn't be possible: https://github.com/alphazolam/RE_RSZ
