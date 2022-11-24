@@ -16,8 +16,8 @@ A lot of the base data for things like armor, weapons, recipes, items, etc, is a
 Note: This is the **BASE** date. As in the raw list of the items and stats for each item. Not shared parameters used by each weapon.
 
 `natives/STM/player/UserData` has parameters for **SOME** things, not all. For a lot of things you're going to need to learn how to make REFramework (REF) scripts.<br>
-This folder has things like `PlayerUserDataSkillParameter.user.2` which contain skill parameters (again, not all of them).<br>
-There's one for some item params, some params for weapons, etc.
+This folder has things like `PlayerUserDataSkillParameter.user.2`, and `PlayerUserDataItemParameter.user.2` which contain skill and item parameters respectively (again, not all of them).<br>
+There's some params for weapons, etc.
 
 Collisions aren't supported yet but they live here: `natives/STM/huntingMachine/hm**/***/shell/collision`
 Other weapon specific stuff: `natives/STM/huntingMachine/hm01/000/userdata/hm001_bullet_data.user.2`
